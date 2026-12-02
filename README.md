@@ -12,4 +12,4 @@ Security-minded builder in Philadelphia, with UPenn certificates in coding and c
 
 ## How I work with AI
 
-AI agents write most of my code. My part is the brief, the review, and the decisions: what to check, what counts as done, and what is not good enough yet. Commits name the agent as co-author, and each project's DECISIONS.md records the choices and the reasons for them.
+AI agents write most of my code. My part is the brief, the review, and the decisions: what to check, what counts as done, and what is not good enough yet. Commits name the agent as co-author, and Scam Cemetery and Tarpit each keep a DECISIONS.md that records the choices and the reasons for them.
